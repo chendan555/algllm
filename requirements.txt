@@ -1,0 +1,9 @@
+langgraph==0.2.45
+langchain-core>=0.3.25
+langchain-community==0.3.12
+dashscope==1.20.0
+openai>=1.0.0
+Pillow>=10.0.0
+fastapi>=0.100.0
+uvicorn>=0.20.0
+pydantic>=2.0.0
